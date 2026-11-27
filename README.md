@@ -41,6 +41,7 @@ Analyzed positive sales by month and identified
 a significant increase during autumn 2011.
 
 December 2011 was excluded from full-month comparisons.
+![Monthly E-commerce Sales Performance](figures/monthly_sales.png)
 
 ### 3. Product Performance
 
